@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./myStyles.css">
+    <title>minor-projects</title>
+</head>
+
+<body>
+    <h1 style="color: red;">MINOR PROJECTS</h1>
+    <h2>Secure Password Policy Testing on a Sample Application</h2>
+    <h3>Objective: Test the effectiveness of password policies and identify potential weaknesses in password handling.</h3>
+    <a class="anchor" href="https://live-chat-client-sec.onrender.com/">Live Chat App  = Click On</a>
+    <h2>Steps:</h2>
+    <ol>
+        <li>Create a sample application or use an open-source platform with user authentication.</li>
+        <li>Test password complexity enforcement (length, special characters, etc.).</li>
+        <li>Check for vulnerabilities such as:</li>
+        <ul type="circle">
+            <li>Weak hashing algorithms (e.g., MD5 or SHA-1).</li>
+            <li>Lack of brute-force protection.</li>
+            <li>Missing account lockout mechanisms.</li>
+        </ul>
+        <li>Tools:</li>
+        <ul type="circle">
+            <li>Use Hashcat or John the Ripper to test password hash strength.</li>
+            <li>Employ Burp Suite to analyze login forms and test for authentication flaws.</li>
+        </ul>
+    </ol>
+
+
+
+    <h2>01. Secure Password Policy Testing on a Sample Application</h2>
+    <h3>Objective: Evaluate and strengthen password security measures.</h3>
+    <h2>Steps:</h2>
+    <ul>
+        <li>Choose a sample authentication system (or create a basic login page).</li>
+        <li>Test password complexity enforcement (length, special characters, etc.).</li>
+        <li>Check for vulnerabilities like:</li>
+        <ul type="circle">
+            <li>Weak hashing algorithms (MD5/SHA-1).</li>
+            <li>Lack of brute-force protection.</li>
+            <li>Missing account lockout mechanisms.</li>
+        </ul>
+        <li>Test password hash strength using Hashcat/John the Ripper.</li>
+    </ul>
+    <h4>Tools:</h4>
+
+    <ul type="circle">
+        <li>Burp Suite (intercept login requests).</li>
+        <li>Hashcat/John the Ripper (hash cracking).</li>
+    </ul>
+
+
+
+    <h2> 02. Network Packet Analysis for Threat Detection</h2>
+    <h3>Objective: Analyze real-time network traffic to detect malicious patterns.</h3>
+    <h2>Steps:</h2>
+    <ul>
+        <li>Capture live network packets using Wireshark.</li>
+        <li>Identify suspicious patterns:</li>
+        <ul type="circle">
+            <li>Port scanning attempts.</li>
+            <li>ARP spoofing/MITM attacks.</li>
+            <li>Unusual DNS requests.</li>
+        </ul>
+        <li>Generate a report with findings and recommendations.</li>
+    </ul>
+    <h4>Tools:</h4>
+    <ul>
+        <li>Wireshark</li>
+        <li>tcpdump</li>
+        <li>Tshark</li>
+    </ul>
+
+
+
+
+    <h2>03. Basic Web Application Penetration Testing</h2>
+    <h3>Objective: Identify vulnerabilities in a web application.</h3>
+    <h2>Steps:</h2>
+    <ul>
+        <li>Choose an open-source vulnerable web app (e.g., DVWA, Juice Shop).</li>
+        <li>Perform penetration testing on:</li>
+        <ul type="circle">
+            <li>SQL Injection (SQLMap)</li>
+            <li>Cross-Site Scripting (XSS) (Burp Suite)</li>
+            <li>Security Misconfigurations</li>
+        </ul>
+        <li>Document vulnerabilities and propose mitigations.</li>
+    </ul>
+    <h4>Tools:</h4>
+    <ul>
+        <li>OWASP ZAP</li>
+        <li>Burp Suite</li>
+        <li>SQLMap</li>
+    </ul>
+
+
+
+
+
+    <h2>04. Malware Behavior Analysis (Static & Dynamic)</h2>
+    <h3>Objective: Analyze the behavior of a known malware sample.</h3>
+    <h2>Steps:</h2>
+    <ul>
+        <li>Set up a controlled sandbox environment (Remnux, Any.run).</li>
+        <li>Perform static analysis using strings, ExifTool, and PEStudio.</li>
+        <li>Run the malware in a VM and monitor network connections using Procmon.</li>
+        <li>Log registry changes and file system modifications.</li>
+    </ul>
+    <h4>Tools:</h4>
+    <ul>
+        <li>Procmon (Process Monitoring)</li>
+        <li>Wireshark</li>
+        <li>PEStudio</li>
+    </ul>
+
+
+
+
+
+</body>
+
+</html>
